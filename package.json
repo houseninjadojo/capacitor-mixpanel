@@ -57,7 +57,7 @@
     "@ionic/prettier-config": "^4.0.0",
     "@ionic/swiftlint-config": "^1.1.2",
     "@types/mixpanel-browser": "^2.38.0",
-    "all-contributors-cli": "^6.24.0",
+    "all-contributors-cli": "^7.0.4",
     "eslint": "^7.11.0",
     "prettier": "~2.8.3",
     "prettier-plugin-java": "~2.1.0",
